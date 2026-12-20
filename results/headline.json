@@ -1,0 +1,23 @@
+{
+  "last": 2025,
+  "recent": 2015,
+  "kenya_first": 37406,
+  "kenya_low_year": 2015,
+  "kenya_low": 33839,
+  "kenya_last": 39138,
+  "kenya_change": 5,
+  "uganda_first": 45480,
+  "uganda_last": 23677,
+  "uganda_lost": 48,
+  "world_2000": 41169443,
+  "world_last_year": 2023,
+  "world_last": 40349919,
+  "countries": 173,
+  "lost": 84,
+  "gained": 68,
+  "compared": 158,
+  "link": -0.05,
+  "wide": 25,
+  "wide_lost": 13,
+  "protected_world": 16.5
+}

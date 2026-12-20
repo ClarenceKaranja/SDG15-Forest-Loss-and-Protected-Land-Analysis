@@ -1,0 +1,159 @@
+code,country,percent,protected_then,protected_now,forest_share
+AFG,Afghanistan,0.0,0.4,3.6,1.9
+AGO,Angola,-7.5,7.0,10.8,51.2
+ALB,Albania,18.0,2.6,23.6,34.3
+ARE,United Arab Emirates,1.0,18.6,19.2,4.6
+ARG,Argentina,-3.8,8.7,8.8,17.1
+ARM,Armenia,-0.0,23.1,38.9,11.8
+AUS,Australia,0.8,14.7,22.0,17.4
+AUT,Austria,0.7,28.4,29.6,47.3
+AZE,Azerbaijan,12.6,10.2,22.1,14.6
+BDI,Burundi,0.0,7.0,7.6,10.9
+BEL,Belgium,-2.7,22.8,16.4,22.0
+BEN,Benin,-10.7,28.9,36.1,28.1
+BFA,Burkina Faso,-27.0,15.8,16.8,12.3
+BGD,Bangladesh,-0.5,4.6,4.2,14.4
+BGR,Bulgaria,3.3,40.6,44.3,36.4
+BHS,"Bahamas, The",0.0,31.2,34.6,50.9
+BIH,Bosnia and Herzegovina,0.1,1.5,9.5,42.2
+BLR,Belarus,4.0,8.8,9.2,44.1
+BLZ,Belize,-5.4,37.5,37.3,58.0
+BOL,Bolivia,-4.1,30.9,30.9,50.2
+BRA,Brazil,-5.7,28.5,30.6,58.5
+BRN,Brunei Darussalam,0.0,46.9,39.9,72.1
+BTN,Bhutan,-1.5,48.0,51.6,70.4
+BWA,Botswana,0.0,29.1,27.6,27.8
+CAF,Central African Republic,-1.0,18.1,14.8,72.5
+CAN,Canada,0.2,9.3,12.9,42.0
+CHE,Switzerland,1.5,9.7,12.5,32.0
+CHL,Chile,-0.3,18.3,21.6,24.5
+CHN,China,8.0,17.1,15.6,24.0
+CIV,Côte d'Ivoire,-15.2,22.9,22.9,12.1
+CMR,Cameroon,-7.2,10.9,11.0,40.7
+COD,"Congo, Dem. Rep.",-2.0,12.7,14.9,61.5
+COG,"Congo, Rep.",-0.3,37.1,36.6,64.0
+COL,Colombia,-2.5,13.9,17.2,53.7
+CRI,Costa Rica,1.2,27.6,26.6,59.1
+CUB,Cuba,2.9,12.4,15.6,34.9
+CYP,Cyprus,-0.6,18.4,38.6,18.6
+CZE,Czechia,2.6,21.7,21.9,38.4
+DEU,Germany,0.4,37.4,39.2,32.8
+DNK,Denmark,2.9,25.6,16.4,16.0
+DOM,Dominican Republic,1.9,23.0,26.3,46.7
+DZA,Algeria,-0.4,7.5,4.7,0.7
+ECU,Ecuador,-4.0,20.0,23.8,49.7
+ERI,Eritrea,-4.0,4.9,0.0,12.0
+ESP,Spain,3.0,28.0,28.1,38.2
+EST,Estonia,1.0,20.1,21.6,57.2
+ETH,Ethiopia,-0.1,18.5,17.0,23.8
+FIN,Finland,0.6,15.0,13.9,74.2
+FJI,Fiji,4.2,5.4,3.9,61.7
+FRA,France,5.7,25.6,28.8,32.9
+GAB,Gabon,-0.3,20.1,22.6,91.4
+GBR,United Kingdom,3.9,28.7,28.4,13.5
+GEO,Georgia,0.0,8.3,22.8,44.6
+GHA,Ghana,5.3,15.1,15.3,30.9
+GIN,Guinea,-12.1,30.7,42.6,20.0
+GMB,"Gambia, The",-22.7,4.1,7.7,21.3
+GNB,Guinea-Bissau,-2.0,16.2,26.2,74.8
+GNQ,Equatorial Guinea,-3.4,23.3,19.0,86.1
+GRC,Greece,16.2,35.0,35.0,36.9
+GTM,Guatemala,-3.7,31.7,20.1,33.1
+GUY,Guyana,-0.5,8.7,8.4,87.1
+HND,Honduras,-10.2,28.0,23.0,52.8
+HRV,Croatia,1.3,38.0,38.4,34.8
+HTI,Haiti,2.1,0.3,8.6,13.5
+HUN,Hungary,1.3,22.6,22.3,22.8
+IDN,Indonesia,1.0,11.9,12.0,50.7
+IND,India,2.7,6.0,7.7,24.4
+IRL,Ireland,10.4,14.4,14.2,12.0
+IRN,"Iran, Islamic Rep.",0.0,7.2,7.8,6.6
+IRQ,Iraq,-8.7,0.9,1.5,1.6
+ISR,Israel,-9.1,19.9,27.6,6.8
+ITA,Italy,5.8,21.5,21.5,31.8
+JAM,Jamaica,6.7,15.9,19.9,56.5
+JPN,Japan,-0.1,19.4,29.7,68.3
+KAZ,Kazakhstan,6.4,3.3,10.1,1.3
+KEN,Kenya,15.7,12.2,13.9,6.6
+KGZ,Kyrgyz Republic,0.7,6.5,6.8,6.5
+KHM,Cambodia,-28.4,26.0,39.8,37.6
+KOR,"Korea, Rep.",-0.9,7.6,17.7,64.4
+LAO,Lao PDR,-2.5,16.7,18.8,56.6
+LBN,Lebanon,0.7,2.6,13.0,13.8
+LBR,Liberia,-10.1,2.5,4.0,66.1
+LBY,Libya,-1.6,0.2,0.1,0.1
+LKA,Sri Lanka,1.1,29.9,30.8,34.4
+LTU,Lithuania,1.3,16.9,18.0,35.4
+LVA,Latvia,2.0,18.2,18.8,55.6
+MAR,Morocco,0.1,30.8,2.1,12.8
+MDA,Moldova,-4.2,4.2,11.5,11.3
+MDG,Madagascar,-11.0,5.0,12.8,17.3
+MEX,Mexico,-1.9,13.7,15.3,34.2
+MKD,North Macedonia,3.2,9.7,29.0,40.8
+MLI,Mali,-8.8,8.3,7.5,8.7
+MMR,Myanmar,-9.7,7.1,6.7,42.0
+MNE,Montenegro,0.0,4.1,22.2,61.5
+MNG,Mongolia,0.0,17.4,19.8,9.1
+MOZ,Mozambique,-7.6,19.3,29.5,41.3
+MRT,Mauritania,2.6,0.6,0.6,1.0
+MWI,Malawi,-17.1,16.9,23.1,22.0
+MYS,Malaysia,-3.0,19.1,13.3,57.7
+NAM,Namibia,-0.1,37.9,39.9,9.8
+NCL,New Caledonia,0.0,54.6,59.6,48.1
+NER,Niger,-7.6,17.3,21.0,0.8
+NGA,Nigeria,-6.9,13.9,13.9,18.9
+NLD,Netherlands,1.2,11.3,22.9,11.0
+NOR,Norway,-0.2,16.9,17.8,33.2
+NPL,Nepal,2.7,23.4,23.6,43.6
+NZL,New Zealand,4.6,32.5,33.4,38.9
+PAK,Pakistan,5.2,12.3,19.1,4.1
+PAN,Panama,-0.6,20.9,31.4,62.2
+PER,Peru,-3.4,31.5,22.1,52.7
+PHL,Philippines,6.1,15.3,16.0,24.8
+PNG,Papua New Guinea,-0.4,3.1,3.7,75.2
+POL,Poland,0.8,30.0,39.6,31.0
+PRI,Puerto Rico (US),-10.7,7.4,6.6,49.7
+PRK,"Korea, Dem. People's Rep.",1.5,2.4,2.4,64.1
+PRT,Portugal,1.5,22.7,23.0,36.6
+PRY,Paraguay,-12.7,6.5,14.9,36.5
+PYF,French Polynesia,0.0,2.0,5.6,42.4
+ROU,Romania,0.8,24.4,24.6,30.2
+RUS,Russian Federation,1.1,9.7,11.5,50.8
+RWA,Rwanda,29.8,8.8,9.1,26.1
+SAU,Saudi Arabia,0.3,31.3,18.5,1.3
+SDN,Sudan,-7.3,2.0,2.8,11.9
+SEN,Senegal,-1.8,25.2,27.5,45.0
+SLB,Solomon Islands,-0.3,2.2,2.4,89.8
+SLE,Sierra Leone,-7.5,9.4,12.6,34.0
+SLV,El Salvador,1.2,8.8,8.3,33.0
+SRB,Serbia,12.9,6.7,14.0,39.2
+SSD,South Sudan,0.0,15.5,15.4,11.3
+SUR,Suriname,-1.1,14.5,14.8,91.5
+SVK,Slovak Republic,1.0,36.8,37.5,40.3
+SVN,Slovenia,-0.4,53.6,40.4,61.8
+SWE,Sweden,-0.2,14.9,15.8,68.6
+SWZ,Eswatini,-3.3,4.0,4.2,25.3
+SYR,Syrian Arab Republic,0.1,0.7,0.7,2.9
+TCD,Chad,-26.2,18.6,21.0,3.0
+TGO,Togo,0.0,27.6,27.9,22.5
+THA,Thailand,-2.1,18.8,18.4,38.7
+TJK,Tajikistan,0.6,22.3,22.6,3.1
+TKM,Turkmenistan,0.0,3.2,4.3,5.0
+TLS,Timor-Leste,-1.1,8.7,16.1,71.0
+TTO,Trinidad and Tobago,-1.8,30.6,30.6,44.2
+TUN,Tunisia,-2.5,5.4,7.9,4.4
+TUR,Türkiye,5.4,0.2,7.0,29.5
+TZA,Tanzania,-9.8,31.9,39.9,49.6
+UGA,Uganda,-10.6,16.1,16.1,11.9
+UKR,Ukraine,4.0,4.0,17.1,17.3
+URY,Uruguay,10.3,2.7,3.1,11.5
+USA,United States,-0.4,13.1,12.9,33.8
+UZB,Uzbekistan,9.7,3.4,14.1,8.8
+VEN,"Venezuela, RB",-1.7,54.1,56.8,53.4
+VNM,Viet Nam,5.2,7.6,7.6,47.1
+VUT,Vanuatu,-2.6,4.2,4.8,74.6
+WSM,Samoa,-2.9,6.8,7.9,57.6
+YEM,"Yemen, Rep.",0.0,0.8,1.1,1.0
+ZAF,South Africa,4.0,11.2,9.6,18.8
+ZMB,Zambia,-1.9,38.0,41.3,60.5
+ZWE,Zimbabwe,-3.8,26.7,28.3,35.7
